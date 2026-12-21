@@ -80,7 +80,7 @@ AI가 생성한 모든 변경 내용은 작더라도 병합하기 전에 검토�
 1. 다음 프롬프트로 Copilot에 앱을 시작하고 브라우저 캔버스에서 페이지를 열도록 요청합니다.
 
     ```plaintext
-    Start the app and open it in the browser canvas.
+        앱을 시작하고 브라우저 캔버스에서 엽니다.
     ```
 
 2. 잠시 후 앱이 시작되고 Copilot app 안에 브라우저 창이 열립니다.
